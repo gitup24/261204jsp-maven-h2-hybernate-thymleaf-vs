@@ -1,0 +1,5 @@
+{
+  "name": "jsp-app",
+  "forwardPorts": [8080],
+  "appPort": [8080]
+}

@@ -36,3 +36,5 @@ In the Deployment tab, click + -> Artifact... -> choose carnet:war or carnet:war
 Set the Application context (e.g., /carnet or /).
 5.
 Click Apply and then Run
+
+it's a plain WAR rather than Spring Boot, it needs JDK 25 for the release setting, and Cargo with Tomcat 10.1.34 runs it via mvn package cargo:run, served at localhost:8080/carnet/. The stack is H2 embedded, Hibernate 6.6.4, Thymeleaf standalone, and JSTL.
